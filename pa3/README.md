@@ -5,9 +5,9 @@ The goal of this project is to analyze Yelp reviews to identify patterns in cust
 
 ## Research Questions
 1. **How do average review ratings and review activity vary over time?**
-   - Examine review counts and average star ratings across different years to identify trends in customer feedback
-2. **How does review length relate to the number of useful votes a review receives?**
-   - Group reviews by text length and compare their average useful votes to explore whether review length is associated with user engagement.
+   - Examine review counts and average star ratings across different years to identify trends in customer feedback.
+2. **Which businesses have the highest average review ratings within each state?**
+   - Identify the top three businesses in each state based on average review ratings, considering only businesses with at least 5 reviews in the prepared dataset.
 
 ## Dataset Description
 **Dataset:** Yelp Academic Dataset - Reviews
@@ -23,8 +23,11 @@ The goal of this project is to analyze Yelp reviews to identify patterns in cust
 | `user_id` | String | Reviewing user's identifier | N/A |
 | `business_id` | String | Reviewed business identifier | N/A |
 | `stars` | Double | Review rating | Stars (1–5) |
-| `date` | Timestamp | Review posting date | Date/time |
-| `text` | String | Review content | Text |
-| `useful` | Long | Useful votes | Votes |
-| `funny` | Long | Funny votes | Votes |
-| `cool` | Long | Cool votes | Votes |
+| `useful` | Integer | Useful votes received | Votes |
+| `funny` | Integer | Funny votes received | Votes |
+| `cool` | Integer | Cool votes received | Votes |
+| `review_time` | Timestamp | Date and time the review was posted | Date/time |
+| `text` | String | Written review content | Text |
+| `review_year` | Integer | Year the review was posted | Calendar year |
+| `text_length` | Integer | Number of characters in the review | Characters |
+| `positive` | Integer | Indicates whether a review received 4 or 5 stars | Binary (0 or 1) |
