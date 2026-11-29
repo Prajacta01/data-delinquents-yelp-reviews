@@ -31,3 +31,19 @@ The goal of this project is to analyze Yelp reviews to identify patterns in cust
 | `review_year` | Integer | Year the review was posted | Calendar year |
 | `text_length` | Integer | Number of characters in the review | Characters |
 | `positive` | Integer | Indicates whether a review received 4 or 5 stars | Binary (0 or 1) |
+
+##Instructions to Run:
+
+##Requirements:
+Google Colab or Jupyter Notebooks
+Python
+PySpark
+DuckDB
+
+##Running the Notebook:
+1. Clone or download the project repository from GitHub.
+2. Open the 'pa3' project directory.
+3. Open 'notebooks/pa3_pyspark.ipynb' using Google Colab or Jupyter Notebook.
+4. Make sure the sample dataset files provided with the project are available in the 'data/sample/' directory.
+5. Verify that the notebook's file paths point to the correct project directory.
+6. Run the notebook cells in order.
