@@ -48,3 +48,7 @@ DuckDB
 4. Make sure the sample dataset files provided with the project are available in the 'data/sample/' directory.
 5. Verify that the notebook's file paths point to the correct project directory.
 6. Run the notebook cells in order.
+
+## AI Disclosure
+
+Used AI to debug, for placing data in CSV files, how to implement DuckDb in Google Colab, as well as how to get input databytes.
