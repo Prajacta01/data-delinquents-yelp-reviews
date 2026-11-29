@@ -1,1 +1,13 @@
+Yelp Reviews Analysis (PA3) - Submission Summary
 
+Included Files:
+1. submission_summary.txt - Lists the files included in the submission and briefly describes their contents.
+2. README.md - Project overview, research questions, dataset description, and instructions for running the notebook.
+3. notebooks/pa3_pyspark.ipynb - Contains the PySpark data preparation, analyses, sampling, and benchmarking code.
+4. data/sample/ - Contains the sample dataset files used an inputs for the project.
+5. out/analysis_1.csv - Contains annual review counts and average star ratings.
+6. out/analysis_2.csv - Contains the top 3 businesses by average review rating within each state.
+7. out/benchmark.csv - Contains the performance comparison between PySpark and DuckDB.
+8. out/quality_checks.csv - Contains the results and counts from the data quality checks.
+9. out/sample_comparison.csv - Contains the comparison of group proportions between the prepared dataset and its 20% sample.
+10. docs/technical_report.pdf - Contains the technical report describing the project goal, data preparation, analysis results, findings, visualization, and limitations. 
