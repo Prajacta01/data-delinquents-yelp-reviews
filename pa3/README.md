@@ -32,15 +32,15 @@ The goal of this project is to analyze Yelp reviews to identify patterns in cust
 | `text_length` | Integer | Number of characters in the review | Characters |
 | `positive` | Integer | Indicates whether a review received 4 or 5 stars | Binary (0 or 1) |
 
-##Instructions to Run:
+## Instructions to Run:
 
-##Requirements:
+## Requirements:
 Google Colab or Jupyter Notebooks
 Python
 PySpark
 DuckDB
 
-##Running the Notebook:
+## Running the Notebook:
 1. Clone or download the project repository from GitHub.
 2. Open the 'pa3' project directory.
 3. Open 'notebooks/pa3_pyspark.ipynb' using Google Colab or Jupyter Notebook.
